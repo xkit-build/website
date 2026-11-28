@@ -1,4 +1,4 @@
-// Replays a terminal of the page: the command is typed, then the log lines of build-script come one after the
+// Replays a terminal of the page: the command is typed, then the log lines of xkit come one after the
 // other. The page holds the end state, so without JavaScript or with reduced motion nothing has to happen.
 import { prefersReducedMotion, wait, whenVisible } from "./motion";
 

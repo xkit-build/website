@@ -1,4 +1,4 @@
-// The languages build-script builds today, as the README of build-script lists them
+// The languages xkit builds today, as the README of xkit lists them
 import { docHref } from "../lib/docs";
 import { HOME } from "../lib/paths";
 
@@ -9,7 +9,7 @@ export interface Language {
     /** a short mark in the display type instead of a logo */
     mark: string;
     use: string;
-    /** a part of build-script, or a plugin of the official list */
+    /** a part of xkit, or a plugin of the official list */
     source: "built in" | "plugin";
     builds: string;
     status: LanguageStatus;

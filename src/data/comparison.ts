@@ -97,7 +97,7 @@ export const POM_XML = `<?xml version="1.0" encoding="UTF-8"?>
 </project>
 `;
 
-/** The example of the README of build-script */
+/** The example of the README of xkit */
 export const PROJECT_BUILD = `use kotlin
 
 build_kotlin(

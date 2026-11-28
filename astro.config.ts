@@ -3,15 +3,14 @@ import { defineConfig, fontProviders } from "astro/config";
 import { docsMarkdown } from "./src/lib/markdown";
 
 // The address of the page comes from the deploy: on GitHub Pages the origin and the base path of the Pages settings,
-// https://build-script.github.io and /website, or the own domain once one is set there. Without them, as in the
-// check and on the dev server, the page lives at the root and has no canonical link.
-// TODO: an own domain in the Pages settings
+// the own domain https://xkit.build at the root, its DNS records on Cloudflare. Without them, as in the check and on
+// the dev server, the page lives at the root and has no canonical link.
 const site = process.env["SITE_ORIGIN"];
 const base = process.env["BASE_PATH"];
 
 // Static pages: HTML rendered at build time, every style inlined into it, the fonts self-hosted and preloaded, a few
 // small scripts for the terminal, the languages and the reveals. No framework at runtime. The docs come from the
-// repositories of build-script as Markdown, see src/data/docs.ts.
+// repositories of xkit as Markdown, see src/data/docs.ts.
 export default defineConfig({
     ...(site ? { site } : {}),
     ...(base ? { base } : {}),

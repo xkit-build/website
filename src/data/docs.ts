@@ -1,20 +1,20 @@
-// The docs of build-script and of its official plugins. They stay in their repositories, npm run docs fetches them
+// The docs of xkit and of its official plugins. They stay in their repositories, npm run docs fetches them
 // into .docs/ and every build renders them as pages below /docs/. The order here is the order of the navigation.
 
 export const DOCS_DIRECTORY = ".docs";
 
-/** What npm run docs writes next to the docs: the commit of every repository it fetched, the version of build-script */
+/** What npm run docs writes next to the docs: the commit of every repository it fetched, the version of xkit */
 export const DOC_SOURCES_FILE = `${DOCS_DIRECTORY}/sources.json`;
 
 export const REPOSITORIES = {
     build: {
-        name: "build-script/build",
-        url: "https://github.com/build-script/build",
+        name: "xkit-build/xkit",
+        url: "https://github.com/xkit-build/xkit",
         branch: "main",
         /** the version the header and the barcode show, from the version of the package */
         versionFile: "Cargo.toml",
     },
-    plugins: { name: "build-script/plugins", url: "https://github.com/build-script/plugins", branch: "main" },
+    plugins: { name: "xkit-build/plugins", url: "https://github.com/xkit-build/plugins", branch: "main" },
 } as const;
 
 export type RepositoryKey = keyof typeof REPOSITORIES;
@@ -107,7 +107,7 @@ export const DOCS: readonly Doc[] = [
         slug: "official-plugins",
         label: "Official plugins",
         group: "Plugins",
-        description: "The official plugins of build-script, how plugins work and how a plugin joins the repository.",
+        description: "The official plugins of xkit, how plugins work and how a plugin joins the repository.",
     },
     {
         repository: "plugins",

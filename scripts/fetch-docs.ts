@@ -1,8 +1,8 @@
 /// <reference types="node" />
-// Fetches the docs of build-script and of its official plugins into .docs/, from the newest commit of each repository:
+// Fetches the docs of xkit and of its official plugins into .docs/, from the newest commit of each repository:
 // only the files src/data/docs.ts lists, with git. It notes the commit of each repository and the version of
-// build-script for the header and the barcode. Every page is built from that, so this runs before every build in the
-// workflows, and by hand after build-script changed: npm run docs
+// xkit for the header and the barcode. Every page is built from that, so this runs before every build in the
+// workflows, and by hand after xkit changed: npm run docs
 import { execFileSync } from "node:child_process";
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { DOC_ALIASES, DOC_SOURCES_FILE, DOCS, DOCS_DIRECTORY, REPOSITORIES, type DocSources, type RepositoryKey } from "../src/data/docs.ts";
@@ -15,7 +15,7 @@ function git(...args: string[]): string {
 function cargoVersion(manifest: string): string {
     const version = /^version\s*=\s*"([^"]+)"/m.exec(manifest)?.[1];
     if (version === undefined) {
-        throw new Error("the Cargo.toml of build-script has no version");
+        throw new Error("the Cargo.toml of xkit has no version");
     }
     return version;
 }

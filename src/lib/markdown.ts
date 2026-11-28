@@ -31,7 +31,7 @@ export function docsMarkdown(base: string): HastPluginEntry {
         }
 
         let title = true;
-        // the README of build-script has its sections as # and its title too: below the title they become ##
+        // the README of xkit has its sections as # and its title too: below the title they become ##
         let sectionsAsTitles = false;
 
         return defineHastPlugin({
@@ -133,7 +133,7 @@ export function docsMarkdown(base: string): HastPluginEntry {
                         }
 
                         // every word of inline code stays whole: a line breaks between them, not after a hyphen of
-                        // --module or build-script, and inside one only when it alone is wider than the line
+                        // --module or xkit, and inside one only when it alone is wider than the line
                         const words = context.textContent(node).split(" ");
                         return {
                             type: "element",

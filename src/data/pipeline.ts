@@ -1,4 +1,4 @@
-// What happens between build and a finished module, in the order build-script does it. The highlighted path is
+// What happens between build and a finished module, in the order xkit does it. The highlighted path is
 // the Kotlin module of the hero, the others are gray, like the languages.
 
 export interface PipelineNode {

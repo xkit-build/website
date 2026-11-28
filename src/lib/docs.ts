@@ -109,11 +109,11 @@ export function docCommit(repository: RepositoryKey): string {
     return docSources()[repository].commit;
 }
 
-/** The version of build-script at the commit its docs were fetched at, from its Cargo.toml */
-export function buildScriptVersion(): string {
+/** The version of xkit at the commit its docs were fetched at, from its Cargo.toml */
+export function xkitVersion(): string {
     const version = docSources().build.version;
     if (version === undefined) {
-        throw new Error(`${DOC_SOURCES_FILE} has no version of build-script: npm run docs notes it`);
+        throw new Error(`${DOC_SOURCES_FILE} has no version of xkit: npm run docs notes it`);
     }
     return version;
 }

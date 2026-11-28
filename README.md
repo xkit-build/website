@@ -1,6 +1,6 @@
-# build-script website
+# xkit website
 
-The landing page of [build-script](https://github.com/build-script/build): one static page, built with
+The landing page of [xkit](https://github.com/xkit-build/xkit): one static page, built with
 [Astro](https://astro.build) and TypeScript.
 
 ```bash
@@ -27,19 +27,19 @@ or no JavaScript, fonts self-hosted and preloaded, no images.
 
 ## Layout
 
-| Path                    | What it holds                                                                   |
-|-------------------------|---------------------------------------------------------------------------------|
-| `src/styles/tokens.css` | The design system: colors, type, spacing, grid. Nothing else defines a color.   |
-| `src/data/`             | What the page says: version, links, the real output of build-script, languages  |
-| `src/components/`       | The sections of the page                                                        |
-| `src/scripts/`          | The TypeScript that runs in the browser                                         |
-| `src/lib/`              | Build-time helpers: highlighting, the Code 39 barcode, escaping                 |
-| `scripts/`              | `subset-fonts.ts`, which writes `src/assets/fonts/`                             |
+| Path                    | What it holds                                                                 |
+|-------------------------|-------------------------------------------------------------------------------|
+| `src/styles/tokens.css` | The design system: colors, type, spacing, grid. Nothing else defines a color. |
+| `src/data/`             | What the page says: version, links, the real output of xkit, languages        |
+| `src/components/`       | The sections of the page                                                      |
+| `src/scripts/`          | The TypeScript that runs in the browser                                       |
+| `src/lib/`              | Build-time helpers: highlighting, the Code 39 barcode, escaping               |
+| `scripts/`              | `subset-fonts.ts`, which writes `src/assets/fonts/`                           |
 
 ## Keeping it true
 
 Every command, script and log line on the page is real. The outputs in `src/data/terminal.ts` and
-`src/data/quickstart.ts` were taken from build-script at the commit in `src/data/site.ts`; update both together.
+`src/data/quickstart.ts` were taken from xkit at the commit in `src/data/site.ts`; update both together.
 Open questions are marked `TODO` in the code, like the domain and the first release.
 
 ## License

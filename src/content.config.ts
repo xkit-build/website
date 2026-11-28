@@ -5,7 +5,7 @@ import { glob } from "astro/loaders";
 import { DOC_SOURCES_FILE, DOCS, DOCS_DIRECTORY } from "./data/docs";
 
 if (!existsSync(DOC_SOURCES_FILE)) {
-    throw new Error(`${DOCS_DIRECTORY}/ has no docs: npm run docs fetches them from the repositories of build-script`);
+    throw new Error(`${DOCS_DIRECTORY}/ has no docs: npm run docs fetches them from the repositories of xkit`);
 }
 
 const docs = defineCollection({

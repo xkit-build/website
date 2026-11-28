@@ -1,6 +1,6 @@
 {
-  "name": "build-script-website",
-  "description": "The landing page of build-script, one build tool for every language",
+  "name": "xkit-website",
+  "description": "The landing page of xkit, one build tool for every language",
   "type": "module",
   "private": true,
   "license": "MIT",
